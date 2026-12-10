@@ -21,5 +21,13 @@ function checkTime(i) {
     return i;
 }
 
+function saveNotes(){
 
+     var notes = document.querySelector("textarea").value;
+     console.log(notes);
+     localStorage.setItem("notes", notes);
+}
+
+document.getElementById("savenote").onclick = saveNotes;
+var notes = document.querySelector("textarea").value = localStorage.getItem("notes");
 
